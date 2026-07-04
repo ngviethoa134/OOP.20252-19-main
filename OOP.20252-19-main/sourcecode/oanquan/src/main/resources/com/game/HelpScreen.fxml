@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="200.0" minWidth="600.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.game.HelpScreenController">
+   <top>
+      <Label alignment="CENTER" text="How to play" BorderPane.alignment="CENTER">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+         <BorderPane.margin>
+            <Insets bottom="15.0" top="15.0" />
+         </BorderPane.margin>
+      </Label>
+   </top>
+   <center>
+      <TextArea editable="false" prefHeight="200.0" prefWidth="600.0" text="OBJECTIVE&#10;The goal of the game is to capture as many gems as possible. The game ends when both Mandarin squares (the large semi-circles at the ends) are empty. The player with the highest total score wins (Large gem = 5 points, Small gem = 1 point).&#10;&#10;INITIAL SETUP&#10;The board consists of 10 small squares (5 on each player's side) and 2 large Mandarin squares at the ends. Initially, each small square contains 5 small gems, and each Mandarin square contains 1 large gem.&#10;&#10;GAMEPLAY&#10;&#10;1. On your turn, select any of the 5 squares on your side of the board and pick up all the gems inside it.&#10;&#10;2. Choose a direction (clockwise or counter-clockwise) and distribute the gems one by one into the consecutive squares, including the Mandarin squares.&#10;&#10;CONTINUING THE TURN&#10;&#10;If the last gem is dropped into a square that already contains gems, you immediately pick up all gems in that square and continue distributing them in the same direction.&#10;&#10;CAPTURING GEMS&#10;&#10;- If the last gem is dropped into a square, and the NEXT square is EMPTY, you capture all the gems in the square immediately following that empty square.&#10;&#10;- Streaks (Combos): If the square following the captured square is also empty, and the next one has gems, you capture those as well. This streak can continue as long as the &quot;empty-then-filled&quot; pattern holds.&#10;&#10;SPECIAL RULES&#10;&#10;- You cannot start distributing gems from a Mandarin square.&#10;&#10;- If it is your turn but all 5 squares on your side are empty, you must use 5 of your previously captured gems to place 1 gem in each of your squares before making a move.&#10;&#10;END OF GAME&#10;When both Mandarin squares are completely empty, the game stops. Any gems remaining in the 10 small squares are automatically captured by the player who controls that side of the board. Tally up the points to determine the winner!" wrapText="true" BorderPane.alignment="CENTER">
+         <BorderPane.margin>
+            <Insets bottom="15.0" left="15.0" right="15.0" />
+         </BorderPane.margin>
+      </TextArea>
+   </center>
+   <bottom>
+      <Button fx:id="btnBackFromHelp" mnemonicParsing="false" onAction="#handleBackFromHelp" prefWidth="150.0" text="Back to menu" BorderPane.alignment="CENTER">
+         <BorderPane.margin>
+            <Insets bottom="15.0" />
+         </BorderPane.margin>
+      </Button>
+   </bottom>
+</BorderPane>
